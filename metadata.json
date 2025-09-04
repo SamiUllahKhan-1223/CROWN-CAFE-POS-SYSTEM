@@ -1,0 +1,5 @@
+{
+  "name": "Crown Cafe POS",
+  "description": "A simple Point of Sale (POS) system for Crown Cafe to manage orders and generate PDF bills for customers.",
+  "requestFramePermissions": []
+}
